@@ -1,0 +1,25 @@
+{
+  "source": "pors/EASA-exam-practice",
+  "status": "retrieved_and_structurally_audited_not_redistributed",
+  "license": "LICENSE and LICENSE.md not found; underlying PDF unidentified",
+  "banks": [
+    {
+      "qualification": "a1_a3",
+      "count": 190,
+      "options": 760,
+      "invalid": [],
+      "duplicateText": 5,
+      "source": "https://github.com/pors/EASA-exam-practice/blob/main/src/data/a1_a3_exam_questions.json",
+      "blob": "50f8594e414dca1bb7d4f7f827e0f74a69a030ae"
+    },
+    {
+      "qualification": "a2",
+      "count": 61,
+      "options": 244,
+      "invalid": [],
+      "duplicateText": 1,
+      "source": "https://github.com/pors/EASA-exam-practice/blob/main/src/data/a2_exam_questions.json",
+      "blob": "8e278897842791eba6a4544d89cbefed40734c0c"
+    }
+  ]
+}

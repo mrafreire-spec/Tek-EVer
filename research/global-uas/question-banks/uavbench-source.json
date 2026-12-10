@@ -1,0 +1,20 @@
+{
+  "repository": "https://github.com/maferrag/UAVBench",
+  "license": "Apache-2.0 repository license; dataset scope to verify",
+  "paper": "https://arxiv.org/abs/2511.11252",
+  "download_links": [
+    "<a href=\"https://github.com/maferrag/UAVBench/blob/main/data/UAVBench_scenarios.zip\">",
+    "📂 <b>Download UAVBench Dataset (ZIP)</b>",
+    "<a href=\"https://github.com/maferrag/UAVBench/blob/main/data/UAVBench_MCQ_dataset.zip\">",
+    "📂 <b>Download UAVBench_MCQ Dataset 50K (ZIP)</b>",
+    "<a href=\"https://github.com/maferrag/UAVBench/blob/main/data/UAVBench_MCQ_Dataset_2k_(Validated).zip\">",
+    "📂 <b>Download UAVBench_MCQ Dataset 2k Validated (ZIP)</b>"
+  ],
+  "reported_counts": {
+    "mcq": 50000,
+    "scenarios": 50000,
+    "validated_subset": 2000
+  },
+  "status": "clone failed DNS; source registered only",
+  "classification": "research benchmark, not official pilot examination bank"
+}

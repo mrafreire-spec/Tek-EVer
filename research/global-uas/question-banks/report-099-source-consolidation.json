@@ -1,0 +1,56 @@
+{
+  "scope": "UAS only",
+  "sources": [
+    {
+      "repo": "Longchank/dronarkorkort-quiz",
+      "path": "questions.js",
+      "count": 200,
+      "language": "sv",
+      "license": "LICENSE not found",
+      "levels": {
+        "A1A3": 101,
+        "A2": 99
+      },
+      "sha": "c3e880459f5adb7b7ca5ea121e005e32e1d5a861"
+    },
+    {
+      "repo": "pors/EASA-exam-practice",
+      "count": 251,
+      "language": "en",
+      "license": "not found",
+      "paths": [
+        "src/data/a1_a3_exam_questions.json",
+        "src/data/a2_exam_questions.json"
+      ]
+    },
+    {
+      "repo": "explooosion/drone-pilot-quiz",
+      "counts": {
+        "ordinary": 388,
+        "professional": 587,
+        "professionalRenewal": 317
+      },
+      "countStatus": "README declared, not extracted",
+      "license": "MIT software; underlying CAA content rights pending"
+    },
+    {
+      "repo": "wenbo0285-crypto/uav-test-tw",
+      "countStatus": "previously reported 1420, not independently verified this round"
+    },
+    {
+      "repo": "Coderrob/faa-drone-operator",
+      "path": "src/questions.ts",
+      "license": "LICENSE not found",
+      "blob": "59f9199d4e5083998d9e84df5aafa1e922b48c57",
+      "characters": 4599
+    },
+    {
+      "repo": "S3OPS/part-107-study-guide",
+      "path": "index.html",
+      "license": "LICENSE not found",
+      "blob": "81105cebda6d792f34ca795c08e0584811af82ee",
+      "characters": 7343
+    }
+  ],
+  "policy": "Source links and audit metadata only for unconfirmed content rights; no redistribution. English translation, regulatory validation and semantic deduplication pending."
+}
